@@ -2,20 +2,34 @@
 
 Graduate student at **MIT** exploring the intersection of **computational physics**, **numerical relativity**, **AI for science**, and **verifiable simulation systems**.
 
+[![Cosmos Archive](https://img.shields.io/badge/Blog-wangyufan.xyz-1f2937?style=flat-square)](https://wangyufan.xyz)
+[![Orbit Atlas](https://img.shields.io/badge/Live_App-solar.wangyufan.xyz-0f766e?style=flat-square)](https://solar.wangyufan.xyz)
+[![MechSpace Lab](https://img.shields.io/badge/Live_Lab-mech.wangyufan.xyz-b45309?style=flat-square)](https://mech.wangyufan.xyz)
+
 Most of my projects share three design principles:
 - **Deterministic & Verifiable Cores** — proof ledgers, exact-coefficient checks, and causal-chain validation rather than black-box outputs.
 - **Reproducible Science** — offline-first, replayable pipelines with explicit negative evidence and audit trails.
-- **Interactive Scientific Visualization** — turning relativistic physics, celestial mechanics, and emergent worlds into inspectable software.
+- **Interactive Scientific Visualization** — turning relativistic physics, celestial mechanics, and mechanical systems into inspectable software.
 
 ---
 
-## Featured Projects
+## Live Websites & Interactive Labs
+
+| Site | Description |
+| :--- | :--- |
+| **[wangyufan.xyz](https://wangyufan.xyz)** — *Cosmos Archive* | Personal knowledge universe covering physics derivations, mystery case files, astronomy visuals, and long-form essays |
+| **[solar.wangyufan.xyz](https://solar.wangyufan.xyz)** — *Orbit Atlas* | Interactive relativistic astronomy atlas with offline ephemerides, orbital mechanics, stellar portraits, and verifiable GR experiments |
+| **[mech.wangyufan.xyz](https://mech.wangyufan.xyz)** — *MechSpace Lab* | Open mechanical engineering lab in the browser — dissect engines, turbofans, rockets, and tourbillons with live constraint solving |
+
+---
+
+## Featured Repositories
 
 ### Physics, Relativity & Scientific Computing
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
 | **[solar-sim-nr](https://github.com/wangyufanshuai/solar-sim-nr)** | Experimental FO-CCZ4 numerical relativity kernels with reproducible exact-coefficient checks | `Python` `SymPy` `SciPy` `C++` |
-| **[orbit-atlas](https://github.com/wangyufanshuai/orbit-atlas)** + **[orbit-relativity-engine](https://github.com/wangyufanshuai/orbit-relativity-engine)** | Science-first interactive astronomy atlas & CPU `float64` Kerr geodesic reference engine | `TypeScript` `WebGL2` `Next.js` `Python` |
+| **[orbit-atlas](https://github.com/wangyufanshuai/orbit-atlas)** + **[orbit-relativity-engine](https://github.com/wangyufanshuai/orbit-relativity-engine)** | Science-first interactive astronomy atlas ([live demo](https://solar.wangyufan.xyz)) & CPU `float64` Kerr geodesic reference engine | `TypeScript` `WebGL2` `Next.js` `Python` |
 | **[kerr-blackhole-renderer](https://github.com/wangyufanshuai/kerr-blackhole-renderer)** | Real-time Kerr black hole and accretion disk renderer using WebGPU compute shaders | `TypeScript` `WebGPU` `Vite` |
 | **[relativity-cosmology-computation-suite](https://github.com/wangyufanshuai/relativity-cosmology-computation-suite)** | 58 installable Python packages for GR, black holes, cosmology & gravitational-wave numerics | `Python` `Pytest` |
 | **[quantum-field-theory-computation-suite](https://github.com/wangyufanshuai/quantum-field-theory-computation-suite)** | 11 installable Python packages for QFT, holography, gauge theory & curved-spacetime QFT | `Python` `Pytest` |
